@@ -15,4 +15,5 @@ Route::post("login", [AuthController::class, "login"]);
 
 Route::middleware("auth:sanctum")->group(function(){
     Route::resource('posts', PostController::class);
+    Route::resource('/profile',ProfileController::class)->only('update');
 });

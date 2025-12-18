@@ -23,6 +23,8 @@ class PostResource extends JsonResource
             'user' => [
                 'id' => $this->user->id,
                 'name' => $this->user->name,
+                'email'=> $this->user->email,
+                // 'profile_image' -> $this->user->profile_image,
             ],
         ];
     }
